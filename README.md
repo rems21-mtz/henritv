@@ -1,4 +1,4 @@
-# Henri TV
+# MFlix
 
 Lecteur IPTV pour Android TV, box, tablette et téléphone (Android 6 ou plus récent).
 
