@@ -8,12 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
-## Nouveautés de la version 0.7.0
+## Nouveautés de la version 0.7.1
 
-- Films et Séries : une rangée « Plateformes » (Netflix, Prime Video, Disney+, HBO Max, Canal+…) avec le nombre de titres. « Toutes » montre tous les titres.
-- Une plateforme ouverte se trie par date, par note ou par nom, et suit le choix des langues.
-- La plateforme s'affiche sous les affiches et dans le carrousel de l'accueil.
-- Elle est reconnue par le nom des catégories du fournisseur. Sans catégorie à ce nom, la rangée n'apparaît pas.
+- La rangée « Plateformes » (Netflix, Prime Video, Disney+…) apparaît aussi quand le fournisseur ne nomme aucune plateforme : MFlix reconnaît alors les films et séries d'après TMDB et JustWatch, pour la France.
+- Il faut une clé TMDB gratuite et personnelle : Réglages, Playlists, « Plateformes ». Une clé donnée sur le téléphone est transmise à la box associée.
+- Les plateformes sont relues une fois par semaine. Rien de la liste n'est envoyé à TMDB.
 
 ## Installer sur une box Android TV
 
@@ -24,6 +23,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 ## Images des émissions
 
 Quand la liste ne fournit pas d'image, l'application lit le guide public de <https://xmltvfr.fr>.
+
+## Plateformes
+
+Les données des plateformes viennent de [TMDB](https://www.themoviedb.org) et de [JustWatch](https://www.justwatch.com).
+This application uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.
 
 ## Licences
 
