@@ -8,6 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.10.0
+
+- Acteurs sur chaque fiche. Toucher un acteur ouvre sa page, avec ses films et ses séries présents dans ta liste.
+- Bande-annonce : elle se lit dans la fiche, et en plein écran. Si YouTube refuse de la lire dans l'application, un bouton l'ouvre dans YouTube.
+- Avec la clé TMDB gratuite (Réglages, Playlists, « Plateformes »), les acteurs ont leur photo, leur rôle et toute leur filmographie. Sans clé, leur page montre seulement les titres dont la fiche a déjà été ouverte.
+
 ## Nouveautés de la version 0.9.0
 
 Pour regarder à plusieurs avec un seul abonnement. Les appareils doivent être associés (Réglages, Appareils) et sur le même réseau.
