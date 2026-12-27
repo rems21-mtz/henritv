@@ -8,11 +8,13 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
-## Nouveautés de la version 0.7.2
+## Nouveautés de la version 0.7.3
 
-- Plateformes : leurs logos s'affichent (fournis par TMDB, avec une clé enregistrée).
-- Chaque plateforme apparaît dès qu'elle est lue. Une lecture coupée reprend seule là où elle s'était arrêtée.
-- La rangée s'affiche aussi quand une catégorie masquée, ou dans une autre langue, porte le nom d'une plateforme.
+- Dans une plateforme, la barre de recherche et les catégories restent affichées. La recherche ne donne que les titres de la plateforme, avec un bouton pour chercher partout.
+- Catégories et plateformes se croisent dans les deux sens : Netflix puis Action, ou Action puis Netflix. Chaque choix indique son nombre de titres.
+- Sur téléphone, la rangée « Plateformes » ne reste plus cachée au-dessus de l'écran quand elle arrive après les affiches.
+- Lecture sur téléphone à l'horizontale : grands boutons Sous-titres, Langue, Qualité, Format et Vitesse, et barre de lecture à faire glisser au doigt. Double appui à droite ou à gauche : avance ou recul de 10 secondes.
+- Champs de saisie : le clavier s'ouvre dès qu'on touche un champ, même déjà rempli, et se rouvre si on l'a fermé.
 - Clé TMDB gratuite et personnelle : Réglages, Playlists, « Plateformes ». Une clé donnée sur le téléphone est transmise à la box associée.
 
 ## Installer sur une box Android TV
