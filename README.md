@@ -8,12 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
-## Nouveautés de la version 0.6.0
+## Nouveautés de la version 0.7.0
 
-- Accueil : un carrousel avec les derniers films et séries ajoutés. Gauche et droite changent de titre, OK ouvre la fiche.
-- Langues des films et séries : le choix est demandé une fois, à la première ouverture de Films ou de Séries. Il se change avec le bouton en haut de ces pages ou dans Réglages, Playlists.
-- Affiches : la langue (FR, VOSTFR, MULTI…) et la qualité (4K, FHD, HD) s'affichent quand le fournisseur les indique.
-- Recherche : les résultats sont classés par section (chaînes, films, séries), avec leur nombre.
+- Films et Séries : une rangée « Plateformes » (Netflix, Prime Video, Disney+, HBO Max, Canal+…) avec le nombre de titres. « Toutes » montre tous les titres.
+- Une plateforme ouverte se trie par date, par note ou par nom, et suit le choix des langues.
+- La plateforme s'affiche sous les affiches et dans le carrousel de l'accueil.
+- Elle est reconnue par le nom des catégories du fournisseur. Sans catégorie à ce nom, la rangée n'apparaît pas.
 
 ## Installer sur une box Android TV
 
