@@ -8,6 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.7.5
+
+- Descriptions des épisodes : sous chaque vignette, et en grand quand un épisode est sélectionné.
+- Quand la liste ne fournit pas de description, elle est cherchée sur TMDB avec la clé gratuite (Réglages, Playlists, « Plateformes »).
+
 ## Nouveautés de la version 0.7.4
 
 - Plusieurs plateformes à la fois : toucher Netflix puis Prime Video montre les titres des deux. Toucher de nouveau une plateforme la retire, « Toutes » remet à zéro.
