@@ -8,6 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.7.4
+
+- Plusieurs plateformes à la fois : toucher Netflix puis Prime Video montre les titres des deux. Toucher de nouveau une plateforme la retire, « Toutes » remet à zéro.
+- Les catégories et la recherche suivent les plateformes choisies. Un titre présent sur deux plateformes n'est compté qu'une fois.
+
 ## Nouveautés de la version 0.7.3
 
 - Dans une plateforme, la barre de recherche et les catégories restent affichées. La recherche ne donne que les titres de la plateforme, avec un bouton pour chercher partout.
