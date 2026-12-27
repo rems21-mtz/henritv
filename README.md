@@ -8,13 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
-## Nouveautés de la version 0.4.0
+## Nouveautés de la version 0.5.0
 
-- Accueil : nombre de films, séries et chaînes arrivés depuis la dernière visite.
-- Films et séries triés par les plus récents.
-- « Reprendre la lecture » : retirer un titre (appui long) ou tout effacer.
-- Chaînes de la TNT à leur vrai numéro, puis les autres chaînes françaises, puis les autres pays.
-- Liste des chaînes et de leur programme sans quitter la chaîne regardée : haut ou bas sur la télécommande, sous la vidéo ou en glissant vers le haut sur téléphone.
+- Synchronisation entre appareils du même réseau Wi-Fi : comptes, favoris et reprises de lecture. À régler dans Réglages, Appareils.
+- Premier lancement : récupérer ses comptes et sa playlist depuis un autre appareil, avec un code à six chiffres.
+- Les chaînes regardées ne sont plus gardées en mémoire : seuls les favoris restent.
+- Accueil : le bandeau du haut s'affiche en entier à la télécommande.
 
 ## Installer sur une box Android TV
 
