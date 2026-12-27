@@ -8,12 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
-## Nouveautés de la version 0.5.0
+## Nouveautés de la version 0.6.0
 
-- Synchronisation entre appareils du même réseau Wi-Fi : comptes, favoris et reprises de lecture. À régler dans Réglages, Appareils.
-- Premier lancement : récupérer ses comptes et sa playlist depuis un autre appareil, avec un code à six chiffres.
-- Les chaînes regardées ne sont plus gardées en mémoire : seuls les favoris restent.
-- Accueil : le bandeau du haut s'affiche en entier à la télécommande.
+- Accueil : un carrousel avec les derniers films et séries ajoutés. Gauche et droite changent de titre, OK ouvre la fiche.
+- Langues des films et séries : le choix est demandé une fois, à la première ouverture de Films ou de Séries. Il se change avec le bouton en haut de ces pages ou dans Réglages, Playlists.
+- Affiches : la langue (FR, VOSTFR, MULTI…) et la qualité (4K, FHD, HD) s'affichent quand le fournisseur les indique.
+- Recherche : les résultats sont classés par section (chaînes, films, séries), avec leur nombre.
 
 ## Installer sur une box Android TV
 
