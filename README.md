@@ -8,12 +8,13 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
-## Nouveautés de la version 0.3.0
+## Nouveautés de la version 0.4.0
 
-- Replay : jusqu'à 7 jours en arrière, ou reprise depuis le début, si l'abonnement le permet.
-- Choix des chaînes d'un ou plusieurs pays.
-- Image de l'émission en cours dans les chaînes et le guide TV.
-- Affichage vertical sur téléphone.
+- Accueil : nombre de films, séries et chaînes arrivés depuis la dernière visite.
+- Films et séries triés par les plus récents.
+- « Reprendre la lecture » : retirer un titre (appui long) ou tout effacer.
+- Chaînes de la TNT à leur vrai numéro, puis les autres chaînes françaises, puis les autres pays.
+- Liste des chaînes et de leur programme sans quitter la chaîne regardée : haut ou bas sur la télécommande, sous la vidéo ou en glissant vers le haut sur téléphone.
 
 ## Installer sur une box Android TV
 
