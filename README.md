@@ -8,6 +8,14 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.8.0
+
+- Âge minimum sur chaque film et série : Tous publics, -10, -12, -16, -18.
+- Comptes enfants : à la création d'un compte, choisir « C'est un compte enfant ? », puis son âge.
+- Code parental à 4 chiffres, le même pour toute la maison : demandé à un enfant pour un titre au-dessus de son âge ou sans âge connu, pour ouvrir ou ajouter un compte, et pour les réglages. Les chaînes pour adultes sont masquées.
+- Réglages, « Contrôle parental » : changer le code. Code oublié : le mot de passe de la playlist permet d'en choisir un autre.
+- Les âges viennent de la liste ou de TMDB, avec la clé gratuite (Réglages, Playlists, « Plateformes »). Sans clé, beaucoup de titres restent sans âge, donc verrouillés pour un enfant.
+
 ## Nouveautés de la version 0.7.5
 
 - Descriptions des épisodes : sous chaque vignette, et en grand quand un épisode est sélectionné.
