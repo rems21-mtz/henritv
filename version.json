@@ -1,24 +1,18 @@
 {
- "code": 19,
- "name": "0.12.0",
- "size": 11660164,
- "sha256": "033c6613316e4d6f1e1e8af691f9e74cb757e0660a0f722ebd1bbf488f101eca",
- "apk": "0a64286a54603b2da99d9e02c9522bee43dc5d33/henritv.apk",
+ "code": 20,
+ "name": "0.12.1",
+ "size": 11660373,
+ "sha256": "7a239c0706e5260634ca0982cbed7403bc00f416b1d2f9b53e524d53062e7a89",
+ "apk": "9a5990a3fe1ad876456041e46565aba3fd0de3ae/henritv.apk",
  "notes": {
   "fr": [
-   "Bande-annonce automatique sur les fiches",
-   "Mises à jour dans l'application",
-   "Format de l'image au choix pendant la lecture"
+   "Accueil : une ligne pour tes films favoris, une pour tes séries favorites"
   ],
   "en": [
-   "Trailers start by themselves on title pages",
-   "Updates inside the app",
-   "Picture format of your choice during playback"
+   "Home: one row for your favourite movies, one for your favourite series"
   ],
   "es": [
-   "Tráiler automático en las fichas",
-   "Actualizaciones dentro de la aplicación",
-   "Formato de imagen a elegir durante la reproducción"
+   "Inicio: una fila para tus películas favoritas y otra para tus series favoritas"
   ]
  }
 }
