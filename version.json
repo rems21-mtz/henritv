@@ -1,0 +1,24 @@
+{
+ "code": 19,
+ "name": "0.12.0",
+ "size": 11660164,
+ "sha256": "033c6613316e4d6f1e1e8af691f9e74cb757e0660a0f722ebd1bbf488f101eca",
+ "apk": "0a64286a54603b2da99d9e02c9522bee43dc5d33/henritv.apk",
+ "notes": {
+  "fr": [
+   "Bande-annonce automatique sur les fiches",
+   "Mises à jour dans l'application",
+   "Format de l'image au choix pendant la lecture"
+  ],
+  "en": [
+   "Trailers start by themselves on title pages",
+   "Updates inside the app",
+   "Picture format of your choice during playback"
+  ],
+  "es": [
+   "Tráiler automático en las fichas",
+   "Actualizaciones dentro de la aplicación",
+   "Formato de imagen a elegir durante la reproducción"
+  ]
+ }
+}
