@@ -8,6 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.11.1
+
+- Recherche dans Films et Séries : une croix l'efface d'un coup et ramène les catégories. À la télécommande, elle est à droite du champ ; au téléphone, dans le champ.
+- Filtre par âge : remettre « Tous les âges » change aussi le titre mis en avant.
+
 ## Nouveautés de la version 0.11.0
 
 - Filtre par âge dans les films et les séries : bouton à côté des langues, une ou plusieurs cases parmi tous publics, -10, -12, -16, -18 et âge inconnu, avec le nombre de titres de chacune.
