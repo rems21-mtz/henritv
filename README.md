@@ -8,6 +8,13 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.11.0
+
+- Filtre par âge dans les films et les séries : bouton à côté des langues, une ou plusieurs cases parmi tous publics, -10, -12, -16, -18 et âge inconnu, avec le nombre de titres de chacune.
+- Il s'ajoute aux langues, aux plateformes, aux catégories et à la recherche de la page. Rien de coché : tous les âges.
+- Chaque compte garde son choix. Un compte enfant ne voit que les âges qui lui sont permis. Les favoris, les reprises, l'accueil et la recherche générale ne sont pas filtrés.
+- Le bouton apparaît dès qu'au moins un âge est connu. La clé TMDB gratuite (Réglages, Playlists, « Plateformes ») en trouve beaucoup plus.
+
 ## Nouveautés de la version 0.10.1
 
 - La langue choisie dans MFlix (Réglages, Affichage) tient partout, même quand le téléphone est dans une autre langue : dates, nombres, noms de langues et de pays, descriptions d'épisodes et bandes-annonces.
