@@ -8,6 +8,10 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.10.1
+
+- La langue choisie dans MFlix (Réglages, Affichage) tient partout, même quand le téléphone est dans une autre langue : dates, nombres, noms de langues et de pays, descriptions d'épisodes et bandes-annonces.
+
 ## Nouveautés de la version 0.10.0
 
 - Acteurs sur chaque fiche. Toucher un acteur ouvre sa page, avec ses films et ses séries présents dans ta liste.
