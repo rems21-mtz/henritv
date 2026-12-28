@@ -8,6 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.12.0
+
+- Bande-annonce automatique : après 5 secondes sur une fiche sans rien toucher, elle démarre avec le son à la place de l'image. Elle se coupe dans Réglages > Lecture. Il faut que le titre ait une bande-annonce connue.
+- Mises à jour dans l'application, sans store : MFlix prévient au démarrage quand une nouvelle version existe, et Réglages > Mise à jour permet de vérifier et d'installer. Android demande de confirmer ; la première fois, il faut autoriser MFlix à installer des applications.
+- Format de l'image pendant la lecture, sur la télé et le téléphone : original, remplir l'écran, étirer, 16:9, 4:3, 21:9. Le choix est gardé.
+
 ## Nouveautés de la version 0.11.1
 
 - Recherche dans Films et Séries : une croix l'efface d'un coup et ramène les catégories. À la télécommande, elle est à droite du champ ; au téléphone, dans le champ.
