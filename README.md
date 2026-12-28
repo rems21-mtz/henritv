@@ -8,6 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.12.1
+
+- Accueil : les favoris ont deux lignes, « Mes films favoris » et « Mes séries favorites ». Une ligne vide ne s'affiche pas.
+- Retirer un favori de l'accueil à la télécommande laisse la sélection sur le titre voisin, au lieu de remonter en haut de la page.
+
 ## Nouveautés de la version 0.12.0
 
 - Bande-annonce automatique : après 5 secondes sur une fiche sans rien toucher, elle démarre avec le son à la place de l'image. Elle se coupe dans Réglages > Lecture. Il faut que le titre ait une bande-annonce connue.
