@@ -1,21 +1,21 @@
 {
- "code": 28,
- "name": "0.13.1",
- "size": 11755626,
- "sha256": "8e238921c65b1d8bc7e7648b99ff738b3c4a02d9824a8ee842c538f56935a663",
- "apk": "3f495b5ebaf8a31bbd42b58bc6a499e408b88e43/henritv.apk",
+ "code": 29,
+ "name": "0.14.0",
+ "size": 11772902,
+ "sha256": "82879540e6b139aa4205925b214712a7291790919eafb3cc385951cc709daf8b",
+ "apk": "5e4a04252c944ebfc327e46e1f3c5f2df9bfdfe4/henritv.apk",
  "notes": {
   "fr": [
-   "« Qui regarde ? » : les 10 derniers films et séries en fond, sans les favoris",
-   "Les images se changent avec les flèches gauche et droite, ou au doigt"
+   "« Mes nouveaux épisodes » : les derniers épisodes de tes séries favorites, sur l’accueil et dans Séries",
+   "« À voir aussi » : des films et séries proches, dans chaque fiche"
   ],
   "en": [
-   "“Who’s watching?”: the 10 latest movies and series in the background, without favourites",
-   "Change the picture with the left and right arrows, or with your finger"
+   "“My new episodes”: the latest episodes of your favourite series, on Home and in Series",
+   "“You might also like”: similar movies and series, on every title page"
   ],
   "es": [
-   "«¿Quién está viendo?»: las 10 últimas películas y series de fondo, sin los favoritos",
-   "Las imágenes se cambian con las flechas izquierda y derecha, o con el dedo"
+   "«Mis nuevos episodios»: los últimos episodios de tus series favoritas, en Inicio y en Series",
+   "«También te puede gustar»: películas y series parecidas, en cada ficha"
   ]
  }
 }
