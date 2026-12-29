@@ -8,6 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.12.7
+
+- **Voir sur Netflix, Prime Video, Disney+, HBO Max ou Canal+** : un bouton dans la fiche d'un film ou d'une série ouvre l'application de la plateforme. Il apparaît si TMDB est synchronisé, si le titre est disponible en France et si l'application est installée, et jamais sur un compte enfant. L'ouverture directe sur le titre n'est pas garantie : la plateforme peut s'ouvrir sur son accueil ou sur sa recherche. À régler dans Réglages > Lecture.
+- **Partager** : un bouton dans la fiche envoie le lien IMDb du titre. Au téléphone, par message ou par une autre application ; sur la TV, avec un QR code à scanner.
+
 ## Nouveautés de la version 0.12.6
 
 - **Catégories à cocher** (Réglages > Catégories) : une case par catégorie, et une case « Tout sélectionner » pour les films, une pour les séries et une pour les chaînes. Pour n'en garder que quelques-unes, décoche tout puis coche celles que tu veux.
