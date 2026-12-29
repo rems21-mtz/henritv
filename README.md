@@ -8,6 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.12.2
+
+- « Acteurs » devient « Distribution » : réalisateur ou réalisatrice (créateur ou créatrice pour une série), actrices et acteurs avec leur rôle, scénario et musique. Un appui sur une personne montre ses films et séries dans ta liste. Le détail des métiers vient de TMDB, avec ta clé gratuite.
+- Radios : fini l'écran noir. Le logo de la radio, « Vous écoutez » suivi de son nom, et une petite animation, à la télé comme sur téléphone. Le titre de la chanson s'ajoute quand la radio l'envoie.
+
 ## Nouveautés de la version 0.12.1
 
 - Accueil : les favoris ont deux lignes, « Mes films favoris » et « Mes séries favorites ». Une ligne vide ne s'affiche pas.
