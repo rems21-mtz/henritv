@@ -8,6 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.13.1
+
+- **« Qui regarde ? » plus simple** : en fond, seulement les 10 derniers films et séries, du plus récent au plus ancien. Les favoris n'y sont plus ; ils restent sur l'accueil de chaque compte.
+- **Les images se changent à la main** : flèches gauche et droite sur la TV, en glissant le doigt au téléphone. Sans rien toucher, elles passent toutes les 8 secondes.
+- Au téléphone, toucher un compte l'ouvre directement.
+
 ## Nouveautés de la version 0.13.0
 
 - **Nouvel écran « Qui regarde ? »** : en fond, les nouveautés et les favoris du compte choisi, une image à la fois.
