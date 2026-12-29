@@ -1,21 +1,21 @@
 {
- "code": 21,
- "name": "0.12.2",
- "size": 11661779,
- "sha256": "f4c7a6d2a74ce2066b5f8fcba769a719c1fb5eb357dfeddd018627b499b80875",
- "apk": "c7ac3068919b2c31526064f4dc0c2ac07dca423e/henritv.apk",
+ "code": 22,
+ "name": "0.12.3",
+ "size": 11678154,
+ "sha256": "678c446a3f13f90ce1bb0371ff04ce86328370153cb73303624462cf84e33708",
+ "apk": "e45bac5877b70c7310f6cf2ab923f162b01d3000/henritv.apk",
  "notes": {
   "fr": [
-   "Distribution : réalisateur, actrices, acteurs, scénario et musique",
-   "Radios : logo, nom et titre de la chanson à la place de l'écran noir"
+   "Les radios sans logo prennent celui d'un annuaire libre, quand il existe",
+   "Il apparaît pendant l'écoute, dans la liste des chaînes et dans le guide"
   ],
   "en": [
-   "Cast and crew: director, actors, writing and music",
-   "Radio: logo, name and song title instead of a black screen"
+   "Radios without a logo get one from a free directory, when it has one",
+   "It shows while listening, in the channel list and in the guide"
   ],
   "es": [
-   "Reparto: director, actrices, actores, guion y música",
-   "Radio: logotipo, nombre y título de la canción en lugar de la pantalla negra"
+   "Las radios sin logo toman el de un directorio libre, cuando existe",
+   "Aparece al escuchar, en la lista de canales y en la guía"
   ]
  }
 }
