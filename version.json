@@ -1,21 +1,21 @@
 {
- "code": 27,
- "name": "0.13.0",
- "size": 11757448,
- "sha256": "4431f307c4a039df9ae444c3c0a415462eac5a6d25906d0a4fe8e2d78bb83646",
- "apk": "2849ebb4c4e05072f4d740496c383171b087d765/henritv.apk",
+ "code": 28,
+ "name": "0.13.1",
+ "size": 11755626,
+ "sha256": "8e238921c65b1d8bc7e7648b99ff738b3c4a02d9824a8ee842c538f56935a663",
+ "apk": "3f495b5ebaf8a31bbd42b58bc6a499e408b88e43/henritv.apk",
  "notes": {
   "fr": [
-   "« Qui regarde ? » : les nouveautés et les favoris de chaque compte en fond",
-   "Flèche droite : ses films et séries favoris, à lancer là où tu t’es arrêté"
+   "« Qui regarde ? » : les 10 derniers films et séries en fond, sans les favoris",
+   "Les images se changent avec les flèches gauche et droite, ou au doigt"
   ],
   "en": [
-   "“Who’s watching?”: each account’s new titles and favourites in the background",
-   "Right arrow: its favourite movies and series, resumed where you stopped"
+   "“Who’s watching?”: the 10 latest movies and series in the background, without favourites",
+   "Change the picture with the left and right arrows, or with your finger"
   ],
   "es": [
-   "«¿Quién está viendo?»: las novedades y los favoritos de cada cuenta de fondo",
-   "Flecha derecha: sus películas y series favoritas, donde las dejaste"
+   "«¿Quién está viendo?»: las 10 últimas películas y series de fondo, sin los favoritos",
+   "Las imágenes se cambian con las flechas izquierda y derecha, o con el dedo"
   ]
  }
 }
