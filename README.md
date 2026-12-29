@@ -8,6 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.14.0
+
+- **Mes nouveaux épisodes** (Accueil et Séries) : les derniers épisodes arrivés pour tes séries favorites, une carte par série, les plus récents d'abord. OK, ou toucher la carte, lance le premier épisode à voir ; un appui long ouvre la fiche de la série. Un épisode quitte la ligne une fois vu, ou au bout de 30 jours. Si le fournisseur ne donne pas la date des épisodes, seuls ceux arrivés après l'installation de cette version sont repérés.
+- **À voir aussi** (fiches des films et des séries) : des films et des séries proches, mélangés, seulement des titres de ta liste. Sur la TV, flèche bas depuis la distribution ou les épisodes ; au téléphone, sous la distribution. Avec la clé TMDB, ce sont ses recommandations ; sans elle, les titres du même genre ou avec les mêmes acteurs. Un compte enfant ne voit que ce qui est de son âge.
+
 ## Nouveautés de la version 0.13.1
 
 - **« Qui regarde ? » plus simple** : en fond, seulement les 10 derniers films et séries, du plus récent au plus ancien. Les favoris n'y sont plus ; ils restent sur l'accueil de chaque compte.
