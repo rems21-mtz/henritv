@@ -8,6 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.12.6
+
+- **Catégories à cocher** (Réglages > Catégories) : une case par catégorie, et une case « Tout sélectionner » pour les films, une pour les séries et une pour les chaînes. Pour n'en garder que quelques-unes, décoche tout puis coche celles que tu veux.
+- Quand tout est masqué, la page le dit et indique où recocher.
+
 ## Nouveautés de la version 0.12.5
 
 - **Un seul Retour** ferme la liste des chaînes ouverte pendant la lecture, et les autres menus du lecteur.
