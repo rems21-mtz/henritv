@@ -8,6 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.12.3
+
+- **Logos des radios** : quand la liste ne donne pas de logo, ou un qui ne s'affiche plus, MFlix prend celui d'un annuaire libre. Il apparaît pendant l'écoute, dans la liste des chaînes et dans le guide. S'il n'existe nulle part, le nom reste affiché.
+- **Discret** : MFlix demande à l'annuaire toutes les radios d'un pays, une fois par mois. Il ne lui dit jamais laquelle est écoutée.
+
 ## Nouveautés de la version 0.12.2
 
 - « Acteurs » devient « Distribution » : réalisateur ou réalisatrice (créateur ou créatrice pour une série), actrices et acteurs avec leur rôle, scénario et musique. Un appui sur une personne montre ses films et séries dans ta liste. Le détail des métiers vient de TMDB, avec ta clé gratuite.
@@ -91,6 +96,10 @@ Pour regarder à plusieurs avec un seul abonnement. Les appareils doivent être 
 ## Images des émissions
 
 Quand la liste ne fournit pas d'image, l'application lit le guide public de <https://xmltvfr.fr>.
+
+## Logos des radios
+
+Quand la liste ne fournit pas de logo, l'application le cherche dans l'annuaire libre [Radio Browser](https://www.radio-browser.info).
 
 ## Plateformes
 
