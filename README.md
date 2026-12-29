@@ -8,6 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.12.5
+
+- **Un seul Retour** ferme la liste des chaînes ouverte pendant la lecture, et les autres menus du lecteur.
+- **Mise à jour plus claire** : la place libre est vérifiée avant de télécharger, et si l'installation échoue, MFlix dit pourquoi.
+- **Ménage** : le fichier téléchargé est effacé au premier lancement de la nouvelle version. Dans Réglages > Mise à jour, un bouton supprime aussi les anciens fichiers de MFlix laissés par un navigateur ou Downloader, avec l'autorisation d'Android.
+
 ## Nouveautés de la version 0.12.4
 
 - **Onglet Radios**, bâti comme Films et Séries : une recherche, tes radios favorites, puis une ligne par catégorie. Il apparaît si la liste contient des radios.
