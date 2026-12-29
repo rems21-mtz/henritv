@@ -1,24 +1,21 @@
 {
- "code": 24,
- "name": "0.12.5",
- "size": 11699840,
- "sha256": "c4f650b47907dbaed2f32c1f1155baa469b9b0ff6875fe56d61afb62d10ba215",
- "apk": "e3724ade4d64fcbe0830f85f65950e1847b9e210/henritv.apk",
+ "code": 25,
+ "name": "0.12.6",
+ "size": 11700242,
+ "sha256": "9f4d0792a320217cf15003124e64b4ebeadcec9fd04dc8c781e6980b1b78ee6b",
+ "apk": "0a97e7243a966b4194211e2e735a0642ebb52558/henritv.apk",
  "notes": {
   "fr": [
-   "Un seul Retour ferme la liste des chaînes pendant la lecture",
-   "Si une installation échoue, MFlix dit pourquoi",
-   "Les anciens fichiers d'installation peuvent être supprimés (Réglages > Mise à jour)"
+   "Réglages > Catégories : une case à cocher par catégorie",
+   "« Tout sélectionner » pour les films, les séries ou les chaînes, en un appui"
   ],
   "en": [
-   "A single Back closes the channel list during playback",
-   "If an installation fails, MFlix says why",
-   "Old installation files can be deleted (Settings > Update)"
+   "Settings > Categories: a checkbox for each category",
+   "“Select all” for movies, series or channels, in one press"
   ],
   "es": [
-   "Un solo Atrás cierra la lista de canales durante la reproducción",
-   "Si una instalación falla, MFlix dice por qué",
-   "Se pueden eliminar los archivos de instalación antiguos (Ajustes > Actualización)"
+   "Ajustes > Categorías: una casilla por categoría",
+   "«Seleccionar todo» para las películas, las series o los canales, con una pulsación"
   ]
  }
 }
