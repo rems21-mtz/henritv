@@ -1,21 +1,21 @@
 {
- "code": 26,
- "name": "0.12.7",
- "size": 11739104,
- "sha256": "5db32ba6c5661d12820b2c34df5dfa7190b80dfcc2fd80ee612d08fcf20de8e8",
- "apk": "53cbf46df119430a5cb9f03dc8b81c5a1bbab6a4/henritv.apk",
+ "code": 27,
+ "name": "0.13.0",
+ "size": 11757448,
+ "sha256": "4431f307c4a039df9ae444c3c0a415462eac5a6d25906d0a4fe8e2d78bb83646",
+ "apk": "2849ebb4c4e05072f4d740496c383171b087d765/henritv.apk",
  "notes": {
   "fr": [
-   "« Voir sur Netflix, Prime Video, Disney+… » dans la fiche, si TMDB est synchronisé et l’application installée",
-   "Bouton Partager : envoie la fiche IMDb d’un film ou d’une série"
+   "« Qui regarde ? » : les nouveautés et les favoris de chaque compte en fond",
+   "Flèche droite : ses films et séries favoris, à lancer là où tu t’es arrêté"
   ],
   "en": [
-   "“Watch on Netflix, Prime Video, Disney+…” on title pages, if TMDB is synced and the app is installed",
-   "Share button: send the IMDb page of a film or series"
+   "“Who’s watching?”: each account’s new titles and favourites in the background",
+   "Right arrow: its favourite movies and series, resumed where you stopped"
   ],
   "es": [
-   "«Ver en Netflix, Prime Video, Disney+…» en la ficha, si TMDB está sincronizado y la aplicación instalada",
-   "Botón Compartir: envía la ficha de IMDb de una película o serie"
+   "«¿Quién está viendo?»: las novedades y los favoritos de cada cuenta de fondo",
+   "Flecha derecha: sus películas y series favoritas, donde las dejaste"
   ]
  }
 }
