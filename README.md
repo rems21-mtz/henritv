@@ -8,6 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.12.4
+
+- **Onglet Radios**, bâti comme Films et Séries : une recherche, tes radios favorites, puis une ligne par catégorie. Il apparaît si la liste contient des radios.
+- **Vrais logos** : quand la liste donne la même image à des radios différentes, comme un drapeau, MFlix prend plutôt le logo de l'annuaire. Une déclinaison sans logo prend celui de sa radio.
+- **Publicité** : pendant une coupure, l'écran d'écoute affiche « Publicité » au lieu de « AD ».
+
 ## Nouveautés de la version 0.12.3
 
 - **Logos des radios** : quand la liste ne donne pas de logo, ou un qui ne s'affiche plus, MFlix prend celui d'un annuaire libre. Il apparaît pendant l'écoute, dans la liste des chaînes et dans le guide. S'il n'existe nulle part, le nom reste affiché.
