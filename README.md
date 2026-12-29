@@ -8,6 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.13.0
+
+- **Nouvel écran « Qui regarde ? »** : en fond, les nouveautés et les favoris du compte choisi, une image à la fois.
+- **Raccourcis vers les favoris** : sur la TV, la flèche droite montre les films et séries favoris du compte, ceux à reprendre d'abord. OK lance le titre là où tu t'es arrêté, au bon épisode pour une série. Au téléphone, ils sont toujours affichés : touche un compte pour le choisir, puis « Ouvrir ».
+- **Comptes protégés** : un compte adulte avec le code cache ses favoris tant que le code n'est pas donné, et ne montre que des titres tous publics. Un compte enfant ne montre que ce qui est de son âge.
+
 ## Nouveautés de la version 0.12.7
 
 - **Voir sur Netflix, Prime Video, Disney+, HBO Max ou Canal+** : un bouton dans la fiche d'un film ou d'une série ouvre l'application de la plateforme. Il apparaît si TMDB est synchronisé, si le titre est disponible en France et si l'application est installée, et jamais sur un compte enfant. L'ouverture directe sur le titre n'est pas garantie : la plateforme peut s'ouvrir sur son accueil ou sur sa recherche. À régler dans Réglages > Lecture.
