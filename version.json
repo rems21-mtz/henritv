@@ -1,21 +1,21 @@
 {
- "code": 29,
- "name": "0.14.0",
- "size": 11772902,
- "sha256": "82879540e6b139aa4205925b214712a7291790919eafb3cc385951cc709daf8b",
- "apk": "5e4a04252c944ebfc327e46e1f3c5f2df9bfdfe4/henritv.apk",
+ "code": 30,
+ "name": "0.15.0",
+ "size": 11794125,
+ "sha256": "d5965a9e8387c539e32373b6c6b4d646b2d7f7d599179a049dd5756410407af4",
+ "apk": "c9da17b6670f00bd6123745b7a13596216a6eb4b/henritv.apk",
  "notes": {
   "fr": [
-   "« Mes nouveaux épisodes » : les derniers épisodes de tes séries favorites, sur l’accueil et dans Séries",
-   "« À voir aussi » : des films et séries proches, dans chaque fiche"
+   "« Marquer comme vu » : garde OK appuyé sur un épisode déjà vu ailleurs, il quitte « Mes nouveaux épisodes »",
+   "Dans la fiche d’une série : marquer un épisode, tout jusqu’ici ou toute la saison"
   ],
   "en": [
-   "“My new episodes”: the latest episodes of your favourite series, on Home and in Series",
-   "“You might also like”: similar movies and series, on every title page"
+   "“Mark as watched”: hold OK on an episode you have already seen elsewhere, it leaves “My new episodes”",
+   "On a series page: mark one episode, all up to here or the whole season"
   ],
   "es": [
-   "«Mis nuevos episodios»: los últimos episodios de tus series favoritas, en Inicio y en Series",
-   "«También te puede gustar»: películas y series parecidas, en cada ficha"
+   "«Marcar como visto»: mantén OK pulsado en un episodio que ya has visto, y sale de «Mis nuevos episodios»",
+   "En la ficha de una serie: marca un episodio, todo hasta aquí o toda la temporada"
   ]
  }
 }
