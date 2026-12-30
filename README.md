@@ -8,6 +8,13 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.15.0
+
+- **Marquer comme vu** : un épisode déjà vu ailleurs ne sort plus dans « Mes nouveaux épisodes ». Garde OK appuyé sur la carte (appui long au téléphone) : marque l'épisode, marque tous les nouveaux d'un coup, ou ouvre la fiche.
+- **Dans la fiche d'une série**, le même geste sur un épisode : cet épisode seulement, tout jusqu'ici (saisons d'avant comprises) ou toute la saison. En cas d'erreur, « Marquer comme non vu ».
+- Les épisodes vus sont assombris avec une pastille « Vu », une saison vue en entier porte une coche, et le bouton « Regarder » propose l'épisode suivant.
+- Un épisode marqué comme vu quitte aussi « Reprendre la lecture ». Chaque compte garde ses propres marques, et elles suivent sur les appareils associés.
+
 ## Nouveautés de la version 0.14.0
 
 - **Mes nouveaux épisodes** (Accueil et Séries) : les derniers épisodes arrivés pour tes séries favorites, une carte par série, les plus récents d'abord. OK, ou toucher la carte, lance le premier épisode à voir ; un appui long ouvre la fiche de la série. Un épisode quitte la ligne une fois vu, ou au bout de 30 jours. Si le fournisseur ne donne pas la date des épisodes, seuls ceux arrivés après l'installation de cette version sont repérés.
