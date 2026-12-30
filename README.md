@@ -8,6 +8,11 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.15.1
+
+- **Marquer comme vu pendant la lecture** (téléphone tenu droit) : un bouton « ✓ » à côté de « Favori » pour l'épisode en cours, et un appui long sur n'importe quel épisode de la liste. La vidéo continue, et la marque reste même si tu quittes avant la fin.
+- **Mise à jour du contenu** : toujours à l'ouverture, et maintenant aussi quand MFlix reste ouvert. Toutes les 12 heures par défaut, de 30 minutes à 24 heures dans Réglages > Playlists. Une lecture n'est jamais interrompue : la mise à jour attend qu'elle se termine.
+
 ## Nouveautés de la version 0.15.0
 
 - **Marquer comme vu** : un épisode déjà vu ailleurs ne sort plus dans « Mes nouveaux épisodes ». Garde OK appuyé sur la carte (appui long au téléphone) : marque l'épisode, marque tous les nouveaux d'un coup, ou ouvre la fiche.
