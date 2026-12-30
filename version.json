@@ -1,21 +1,21 @@
 {
- "code": 30,
- "name": "0.15.0",
- "size": 11794125,
- "sha256": "d5965a9e8387c539e32373b6c6b4d646b2d7f7d599179a049dd5756410407af4",
- "apk": "c9da17b6670f00bd6123745b7a13596216a6eb4b/henritv.apk",
+ "code": 31,
+ "name": "0.15.1",
+ "size": 11794910,
+ "sha256": "9c24794130c9b2b277003641b8e913f99f1f3a067b15d97917f5931f0da8105d",
+ "apk": "45f24b0e0c6460e0043696b949644a33d2cab490/henritv.apk",
  "notes": {
   "fr": [
-   "« Marquer comme vu » : garde OK appuyé sur un épisode déjà vu ailleurs, il quitte « Mes nouveaux épisodes »",
-   "Dans la fiche d’une série : marquer un épisode, tout jusqu’ici ou toute la saison"
+   "Au téléphone, pendant la lecture : bouton « ✓ » ou appui long pour marquer un épisode comme vu",
+   "Le contenu se met à jour aussi quand MFlix reste ouvert : toutes les 12 h, réglable de 30 min à 24 h"
   ],
   "en": [
-   "“Mark as watched”: hold OK on an episode you have already seen elsewhere, it leaves “My new episodes”",
-   "On a series page: mark one episode, all up to here or the whole season"
+   "On your phone, while playing: “✓” button or long press to mark an episode as watched",
+   "Content also updates while MFlix stays open: every 12 h, adjustable from 30 min to 24 h"
   ],
   "es": [
-   "«Marcar como visto»: mantén OK pulsado en un episodio que ya has visto, y sale de «Mis nuevos episodios»",
-   "En la ficha de una serie: marca un episodio, todo hasta aquí o toda la temporada"
+   "En el teléfono, durante la reproducción: botón «✓» o pulsación larga para marcar un episodio como visto",
+   "El contenido también se actualiza si MFlix sigue abierto: cada 12 h, ajustable de 30 min a 24 h"
   ]
  }
 }
