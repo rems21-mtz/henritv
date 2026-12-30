@@ -8,6 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.15.2
+
+- **Chaînes en HD par défaut** : quand une chaîne existe en plusieurs qualités, MFlix ouvre la HD, puis à défaut la FHD, la 4K et la SD. Les autres qualités restent accessibles pendant la lecture avec le bouton « Qualité ».
+- **Favoris** : les chaînes gardées en FHD ou en 4K passent toutes seules à leur version HD, sans changer de place.
+- **Secours automatique** : si une qualité ne démarre pas, MFlix essaie la suivante et le dit à l'écran. Le favori, lui, reste en HD.
+
 ## Nouveautés de la version 0.15.1
 
 - **Marquer comme vu pendant la lecture** (téléphone tenu droit) : un bouton « ✓ » à côté de « Favori » pour l'épisode en cours, et un appui long sur n'importe quel épisode de la liste. La vidéo continue, et la marque reste même si tu quittes avant la fin.
