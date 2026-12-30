@@ -1,21 +1,21 @@
 {
- "code": 31,
- "name": "0.15.1",
- "size": 11794910,
- "sha256": "9c24794130c9b2b277003641b8e913f99f1f3a067b15d97917f5931f0da8105d",
- "apk": "45f24b0e0c6460e0043696b949644a33d2cab490/henritv.apk",
+ "code": 32,
+ "name": "0.15.2",
+ "size": 11795400,
+ "sha256": "e4e1c25ba67ccb00e46c0a95ca94e8a859a6fc30daa973343a6cf9c75d3a13fe",
+ "apk": "93247beafb2f74ebd8fcb104fc711bed0296fa17/henritv.apk",
  "notes": {
   "fr": [
-   "Au téléphone, pendant la lecture : bouton « ✓ » ou appui long pour marquer un épisode comme vu",
-   "Le contenu se met à jour aussi quand MFlix reste ouvert : toutes les 12 h, réglable de 30 min à 24 h"
+   "Les chaînes s’ouvrent en HD par défaut, et tes chaînes favorites en FHD ou en 4K passent toutes seules en HD",
+   "Si une qualité ne démarre pas, MFlix essaie la suivante"
   ],
   "en": [
-   "On your phone, while playing: “✓” button or long press to mark an episode as watched",
-   "Content also updates while MFlix stays open: every 12 h, adjustable from 30 min to 24 h"
+   "Channels now open in HD by default, and your favorite FHD or 4K channels switch to HD on their own",
+   "If one quality won’t start, MFlix tries the next one"
   ],
   "es": [
-   "En el teléfono, durante la reproducción: botón «✓» o pulsación larga para marcar un episodio como visto",
-   "El contenido también se actualiza si MFlix sigue abierto: cada 12 h, ajustable de 30 min a 24 h"
+   "Los canales se abren en HD por defecto, y tus canales favoritos en FHD o 4K pasan solos a HD",
+   "Si una calidad no arranca, MFlix prueba la siguiente"
   ]
  }
 }
