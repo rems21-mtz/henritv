@@ -1,21 +1,21 @@
 {
- "code": 34,
- "name": "0.16.0",
- "size": 11811967,
- "sha256": "58e168c7677d76829e748dc40bb00ca13e573141a0b054e507f71aef651b37b4",
- "apk": "539dbcad27269d41221697bfba47aa2d8c64cb99/henritv.apk",
+ "code": 35,
+ "name": "0.17.0",
+ "size": 11828878,
+ "sha256": "46fb884a82875c882b7f05c56acdb5067f6a5e53bcc89d95d56941ab1d767ad3",
+ "apk": "8323077f7e822029c21d65945849231e26ee5ba1/henritv.apk",
  "notes": {
   "fr": [
-   "Page Chaînes : tes chaînes favorites en grandes vignettes, entre les filtres et la liste",
-   "À la télécommande, la chaîne choisie s’ouvre en très grand avec l’émission en cours"
+   "Range tes chaînes favorites : garde OK (ou le doigt) appuyé, déplace, puis valide",
+   "Cet ordre suit sur l’accueil, pendant la lecture et sur tes autres appareils"
   ],
   "en": [
-   "Channels page: your favourite channels as large cards, between the filters and the list",
-   "With the remote, the selected channel opens extra large with the current programme"
+   "Sort your favourite channels: hold OK (or your finger), move, then confirm",
+   "The order follows on the home page, during playback and on your other devices"
   ],
   "es": [
-   "Página Canales: tus canales favoritos en tarjetas grandes, entre los filtros y la lista",
-   "Con el mando, el canal elegido se abre muy grande con el programa actual"
+   "Ordena tus canales favoritos: mantén OK (o el dedo), mueve y confirma",
+   "El orden se aplica en el inicio, durante la reproducción y en tus otros dispositivos"
   ]
  }
 }
