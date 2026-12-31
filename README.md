@@ -8,6 +8,12 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.16.0
+
+- **Mes chaînes favorites en grand** : la page Chaînes commence par une ligne avec tes chaînes favorites, entre les filtres et la liste complète.
+- **À la télécommande** : la chaîne choisie s’ouvre en très grand, avec l’image de l’émission, son titre et le temps restant. OK la lance, OK maintenu la retire des favoris.
+- **Au téléphone** : les mêmes grandes vignettes, à faire glisser au doigt.
+
 ## Nouveautés de la version 0.15.3
 
 - **Radios à part** : les radios n’apparaissent plus que dans la section « Radios ». Elles quittent la page Chaînes, le guide TV, l’accueil et le passage d’une chaîne à l’autre.
