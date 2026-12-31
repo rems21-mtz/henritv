@@ -8,6 +8,13 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.17.0
+
+- **Range tes chaînes favorites** : dans la ligne « Mes chaînes favorites » de la page Chaînes, choisis toi-même leur ordre.
+- **À la télécommande** : garde OK appuyé pour soulever une chaîne, déplace-la avec gauche et droite, puis valide avec OK. Retour annule, bas la retire des favoris.
+- **Au téléphone** : garde le doigt appuyé sur une chaîne, fais-la glisser et relâche. Dépose-la sur « Retirer des favoris » pour l’enlever.
+- **Partout pareil** : l’accueil, le filtre « Favoris », la liste pendant la lecture et tes autres appareils associés suivent cet ordre. Une nouvelle favorite arrive à la fin.
+
 ## Nouveautés de la version 0.16.0
 
 - **Mes chaînes favorites en grand** : la page Chaînes commence par une ligne avec tes chaînes favorites, entre les filtres et la liste complète.
