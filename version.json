@@ -1,21 +1,21 @@
 {
- "code": 33,
- "name": "0.15.3",
- "size": 11795404,
- "sha256": "5bb317b6e3e091f56668b4cf1254707185609468bf746dca9ddbd89eefd0eb92",
- "apk": "012f465c104fc08bf3fa987f0ec8efcc66a268cb/henritv.apk",
+ "code": 34,
+ "name": "0.16.0",
+ "size": 11811967,
+ "sha256": "58e168c7677d76829e748dc40bb00ca13e573141a0b054e507f71aef651b37b4",
+ "apk": "539dbcad27269d41221697bfba47aa2d8c64cb99/henritv.apk",
  "notes": {
   "fr": [
-   "Les radios ne sont plus mélangées aux chaînes : elles restent dans la section Radios",
-   "Les chaînes sont renumérotées sans les radios"
+   "Page Chaînes : tes chaînes favorites en grandes vignettes, entre les filtres et la liste",
+   "À la télécommande, la chaîne choisie s’ouvre en très grand avec l’émission en cours"
   ],
   "en": [
-   "Radio stations are no longer mixed with TV channels: they stay in the Radios section",
-   "Channels are renumbered without the radio stations"
+   "Channels page: your favourite channels as large cards, between the filters and the list",
+   "With the remote, the selected channel opens extra large with the current programme"
   ],
   "es": [
-   "Las radios ya no se mezclan con los canales: se quedan en la sección Radios",
-   "Los canales se numeran de nuevo sin las radios"
+   "Página Canales: tus canales favoritos en tarjetas grandes, entre los filtros y la lista",
+   "Con el mando, el canal elegido se abre muy grande con el programa actual"
   ]
  }
 }
