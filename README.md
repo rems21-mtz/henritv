@@ -8,6 +8,13 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.15.3
+
+- **Radios à part** : les radios n’apparaissent plus que dans la section « Radios ». Elles quittent la page Chaînes, le guide TV, l’accueil et le passage d’une chaîne à l’autre.
+- **Numéros des chaînes** : la numérotation est refaite sans les radios, donc sans trous. La TNT garde ses numéros.
+- **Pendant l’écoute** : la liste à portée de main est celle des radios.
+- **Recherche globale** : les radios trouvées ont leur propre ligne.
+
 ## Nouveautés de la version 0.15.2
 
 - **Chaînes en HD par défaut** : quand une chaîne existe en plusieurs qualités, MFlix ouvre la HD, puis à défaut la FHD, la 4K et la SD. Les autres qualités restent accessibles pendant la lecture avec le bouton « Qualité ».
