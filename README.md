@@ -8,6 +8,15 @@ L'application ne contient aucune chaîne ni aucun contenu : elle lit la liste fo
 
 <https://github.com/rems21-mtz/henritv/raw/main/henritv.apk>
 
+## Nouveautés de la version 0.19.0
+
+- **Sous-titres gardés** : active-les une fois, ils restent pour les épisodes et les titres suivants, jusqu’à ce que tu changes. La langue audio aussi. Chaque compte a son choix, et les chaînes ont le leur.
+- **Apparence des sous-titres** : police, taille, couleur et fond, avec un aperçu, dans Réglages > Sous-titres ou pendant la lecture. Les sous-titres qui sont des images ne peuvent pas changer.
+- **État du réseau** : une icône à côté de l’heure (en haut au téléphone) montre le Wi-Fi, le câble ou la 4G/5G, et prévient quand la connexion est faible ou coupée.
+- **Coupure pendant la lecture** : MFlix attend et reprend tout seul, au même endroit pour un film, en direct pour une chaîne. La mise à jour du contenu attend aussi le retour du réseau.
+- **Réglages > Réseau** : un test dit si le problème vient de ta connexion ou de ton fournisseur, et quelle qualité choisir.
+- **En 4G/5G** (téléphone) : MFlix demande avant de lire. Tu peux tout autoriser, ou n’utiliser que le Wi-Fi.
+
 ## Nouveautés de la version 0.18.0
 
 - **Range tes films et tes séries favoris** : choisis leur ordre comme pour les chaînes, dans « Mes films favoris » et « Mes séries favorites » sur l’accueil, et dans la ligne « Favoris » des pages Films et Séries.
