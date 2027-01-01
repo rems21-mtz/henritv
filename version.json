@@ -1,21 +1,21 @@
 {
- "code": 35,
- "name": "0.17.0",
- "size": 11828878,
- "sha256": "46fb884a82875c882b7f05c56acdb5067f6a5e53bcc89d95d56941ab1d767ad3",
- "apk": "8323077f7e822029c21d65945849231e26ee5ba1/henritv.apk",
+ "code": 36,
+ "name": "0.18.0",
+ "size": 11829006,
+ "sha256": "37281d2e73f4afaa71647879e11eeefdbf50970f5125192d503b4509275f5e73",
+ "apk": "203a0121b3a0892a10858bbc482ca8565fd65e38/henritv.apk",
  "notes": {
   "fr": [
-   "Range tes chaînes favorites : garde OK (ou le doigt) appuyé, déplace, puis valide",
-   "Cet ordre suit sur l’accueil, pendant la lecture et sur tes autres appareils"
+   "Range tes films et tes séries favoris : garde OK (ou le doigt) appuyé, déplace, puis valide",
+   "La page « Favoris » et tes autres appareils suivent cet ordre"
   ],
   "en": [
-   "Sort your favourite channels: hold OK (or your finger), move, then confirm",
-   "The order follows on the home page, during playback and on your other devices"
+   "Sort your favourite films and series: hold OK (or your finger), move, then confirm",
+   "The Favourites page and your other devices follow that order"
   ],
   "es": [
-   "Ordena tus canales favoritos: mantén OK (o el dedo), mueve y confirma",
-   "El orden se aplica en el inicio, durante la reproducción y en tus otros dispositivos"
+   "Ordena tus películas y series favoritas: mantén OK (o el dedo), mueve y confirma",
+   "La página Favoritos y tus otros dispositivos siguen ese orden"
   ]
  }
 }
