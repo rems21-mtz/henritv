@@ -1,21 +1,21 @@
 {
- "code": 36,
- "name": "0.18.0",
- "size": 11829006,
- "sha256": "37281d2e73f4afaa71647879e11eeefdbf50970f5125192d503b4509275f5e73",
- "apk": "203a0121b3a0892a10858bbc482ca8565fd65e38/henritv.apk",
+ "code": 37,
+ "name": "0.19.0",
+ "size": 11895930,
+ "sha256": "eb209f9bcf174070cebca055e35024a8369e760bf9aff450751773f8b1624dd2",
+ "apk": "9c6d1f63701b79516cc286b325dc5a927dc6ba87/henritv.apk",
  "notes": {
   "fr": [
-   "Range tes films et tes séries favoris : garde OK (ou le doigt) appuyé, déplace, puis valide",
-   "La page « Favoris » et tes autres appareils suivent cet ordre"
+   "Sous-titres et langue audio gardés d’un épisode à l’autre ; police, taille et couleur au choix",
+   "État du réseau près de l’heure, reprise automatique après une coupure, et test dans Réglages > Réseau"
   ],
   "en": [
-   "Sort your favourite films and series: hold OK (or your finger), move, then confirm",
-   "The Favourites page and your other devices follow that order"
+   "Subtitles and audio language kept from one episode to the next; choose the font, size and colour",
+   "Network status next to the clock, automatic resume after a cut, and a test in Settings > Network"
   ],
   "es": [
-   "Ordena tus películas y series favoritas: mantén OK (o el dedo), mueve y confirma",
-   "La página Favoritos y tus otros dispositivos siguen ese orden"
+   "Subtítulos e idioma de audio guardados de un episodio a otro; elige fuente, tamaño y color",
+   "Estado de la red junto a la hora, reanudación automática tras un corte y prueba en Ajustes > Red"
   ]
  }
 }
